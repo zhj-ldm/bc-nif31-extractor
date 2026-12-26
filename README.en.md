@@ -4,7 +4,7 @@
 
 Pure Python, zero dependencies. Converts single files or whole folders in batch mode, embeds textures as PNG inside the GLB, and outputs files that load directly in Blender, Three.js and any glTF viewer.
 
-**简体中文** | [English](README.en.md)
+[简体中文](README.md) | **English**
 
 ---
 
